@@ -2,7 +2,7 @@
 
 namespace App\class;
 
-use App\class\Employe;
+
 
 
 class Manager extends Employe {

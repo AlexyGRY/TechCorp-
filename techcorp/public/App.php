@@ -1,9 +1,9 @@
 <?php
 
-require_once "../src/class/Manager.php";
+require_once "../vendor/autoload.php";
 
 
-use App\class\Employe;
+
 use App\class\Manager;
 
 
